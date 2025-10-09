@@ -13,7 +13,7 @@
         "url": "git@github.com:F4-Group/bunyan-gelf.git"
     },
     "dependencies": {
-        "gelf": "^2.0.1",
+        "gelf": "git+https://github.com/F4-Group/gelf-node#2.0.1-f4-1",
         "flat": "^5.0.2"
     },
     "devDependencies": {
